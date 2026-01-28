@@ -1,0 +1,16 @@
+banking/templates
+    /banking
+        -- index.html
+        -- Banking.html
+        -- Transactions.html
+
+user/templates
+    /user
+        -- index.html
+        -- users.html
+        -- login.html
+
+
+Total Templates
+banking/index.html
+banking/banking.html
